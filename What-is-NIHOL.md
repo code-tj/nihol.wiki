@@ -1,1 +1,1 @@
-NIHOL is light PHP framework, powered by developers from Tajikistan (code.tj team). 
+-NIHOL is light PHP framework, powered by developers from Tajikistan (code.tj team). The main idea is - to create a platform, which will include our efforts and experience of real projects that will serve as a convenient tool for creating web applications.
