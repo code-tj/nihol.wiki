@@ -1,1 +1,1 @@
-Welcome to the nihol wiki! Nihol - light PHP framework.
+Welcome to the NIHOL wiki! NIHOL - light PHP framework.
