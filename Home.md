@@ -1,1 +1,1 @@
-Welcome to the nihol wiki!
+Welcome to the NIHOL's wiki!
