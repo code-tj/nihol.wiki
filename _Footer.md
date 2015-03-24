@@ -1,1 +1,1 @@
-Powered by CODE.TJ
+:: CODE.TJ ::
