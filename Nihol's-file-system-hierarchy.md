@@ -1,3 +1,1 @@
-### Nihol's file system hierarchy:
-
 ...
